@@ -1,0 +1,16 @@
+{
+  "name": "project7test",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ICSI301 Төсөл 7 - Серверийн API-гийн Mocha тест",
+  "scripts": {
+    "test": "mocha serverApiTest.js sessionInputApiTest.js",
+    "test:password": "mocha passwordApiTest.js"
+  },
+  "author": "Mendel Rosenblum <mendel@cs.stanford.edu>, Amarsanaa Ganbold",
+  "license": "ISC",
+  "devDependencies": {
+    "mocha": "^12.0.3"
+  }
+}
